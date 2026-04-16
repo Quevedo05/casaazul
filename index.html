@@ -1,0 +1,432 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Casa Azul - Café Artesanal</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Lato:wght@300;400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- HERO SECTION -->
+    <section class="hero">
+        <div class="hero__content">
+            <div class="hero__logo">
+                <h1 class="logo-text">Casa Azul</h1>
+                <div class="logo-line"></div>
+            </div>
+            <p class="hero__tagline">Todo listo, solo faltas vos...</p>
+            <div class="hero__cta">
+                <a href="#menu" class="btn btn--primary">Ver Menú</a>
+                <a href="#contact" class="btn btn--secondary">Reservar</a>
+            </div>
+            <div class="hero__hours">
+                <p>Lunes a Viernes</p>
+                <p>8:30 a 13:30 | 17:30 a 21:30</p>
+            </div>
+        </div>
+        <div class="hero__decoration">
+            <svg viewBox="0 0 100 100" class="coffee-icon">
+                <circle cx="50" cy="30" r="12" fill="none" stroke="currentColor" stroke-width="1.5"/>
+                <path d="M 40 42 Q 40 50 50 55 Q 60 50 60 42" fill="none" stroke="currentColor" stroke-width="1.5"/>
+                <line x1="65" y1="45" x2="70" y2="40" stroke="currentColor" stroke-width="1.5"/>
+            </svg>
+        </div>
+    </section>
+
+    <!-- ABOUT SECTION -->
+    <section class="about" id="about">
+        <div class="container">
+            <h2 class="section-title">Sobre Nosotros</h2>
+            <div class="about__content">
+                <p>En Casa Azul creemos que cada taza cuenta una historia. Desde el 2020, preparamos cafés de especialidad con dedicación artesanal, acompañados de una repostería casera y un espacio pensado para que disfrutes cada momento.</p>
+                <p>Nos encontramos en General Paz 389, un rincón diseñado con calidez donde podés trabajar, reunirte o simplemente tomar un café mientras disfrutas de la buena compañía.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- MENU SECTION -->
+    <section class="menu" id="menu">
+        <div class="container">
+            <h2 class="section-title">Nuestro Menú</h2>
+
+            <div class="menu-tabs">
+                <button class="menu-tab active" data-category="cafe">Café</button>
+                <button class="menu-tab" data-category="iced">Iced Coffee</button>
+                <button class="menu-tab" data-category="cold">Bebidas Frías</button>
+                <button class="menu-tab" data-category="tea">Té</button>
+                <button class="menu-tab" data-category="brunch">Brunch</button>
+                <button class="menu-tab" data-category="bakery">Pastelería</button>
+                <button class="menu-tab" data-category="gluten">Sin Gluten</button>
+                <button class="menu-tab" data-category="salado">Salado</button>
+            </div>
+
+            <div class="menu-content">
+                <!-- CAFÉ -->
+                <div class="menu-category active" data-category="cafe">
+                    <div class="menu-items">
+                        <div class="menu-item">
+                            <span class="item-name">Espresso Doble</span>
+                            <span class="item-price">$4.600</span>
+                        </div>
+                        <div class="menu-item">
+                            <span class="item-name">Americano</span>
+                            <span class="item-price">$4.600</span>
+                        </div>
+                        <div class="menu-item">
+                            <span class="item-name">Latte</span>
+                            <span class="item-price">$5.200</span>
+                        </div>
+                        <div class="menu-item">
+                            <span class="item-name">Flat White</span>
+                            <span class="item-price">$4.900</span>
+                        </div>
+                        <div class="menu-item">
+                            <span class="item-name">Caramel Latte</span>
+                            <span class="item-price">$5.800</span>
+                        </div>
+                        <div class="menu-item">
+                            <span class="item-name">Cappuccino</span>
+                            <span class="item-price">$5.200</span>
+                        </div>
+                        <div class="menu-item">
+                            <span class="item-name">Mocca</span>
+                            <span class="item-price">$6.500</span>
+                        </div>
+                        <div class="menu-item">
+                            <span class="item-name">Hot Chocolate</span>
+                            <span class="item-price">$5.700</span>
+                        </div>
+                    </div>
+                    <p class="menu-note">Leche vegetal +$850</p>
+                </div>
+
+                <!-- ICED COFFEE -->
+                <div class="menu-category" data-category="iced">
+                    <div class="menu-items">
+                        <div class="menu-item">
+                            <span class="item-name">Iced Americano</span>
+                            <span class="item-price">$4.800</span>
+                        </div>
+                        <div class="menu-item">
+                            <span class="item-name">Iced Latte</span>
+                            <span class="item-price">$5.300</span>
+                        </div>
+                        <div class="menu-item">
+                            <span class="item-name">Iced Caramel Latte</span>
+                            <span class="item-price">$6.000</span>
+                        </div>
+                        <div class="menu-item">
+                            <span class="item-name">Espresso Tonic</span>
+                            <span class="item-price">$6.200</span>
+                        </div>
+                        <div class="menu-item">
+                            <span class="item-name">Affogato</span>
+                            <span class="item-price">$7.200</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- COLD DRINKS -->
+                <div class="menu-category" data-category="cold">
+                    <div class="menu-items">
+                        <div class="menu-item">
+                            <span class="item-name">Limonada</span>
+                            <span class="item-price">$3.100</span>
+                        </div>
+                        <div class="menu-item">
+                            <span class="item-name">Jugo de Naranja</span>
+                            <span class="item-price">$3.100</span>
+                        </div>
+                        <div class="menu-item">
+                            <span class="item-name">Gaseosas</span>
+                            <span class="item-price">$2.500</span>
+                        </div>
+                        <div class="menu-item">
+                            <span class="item-name">Agua Mineral</span>
+                            <span class="item-price">$2.100</span>
+                        </div>
+                        <div class="menu-item">
+                            <span class="item-name">Agua con Gas</span>
+                            <span class="item-price">$2.100</span>
+                        </div>
+                        <div class="menu-item">
+                            <span class="item-name">Vermouth</span>
+                            <span class="item-price">$6.000</span>
+                        </div>
+                        <div class="menu-item">
+                            <span class="item-name">Copa de Vino</span>
+                            <span class="item-price">$6.000</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- TEA -->
+                <div class="menu-category" data-category="tea">
+                    <div class="menu-items">
+                        <div class="menu-item">
+                            <span class="item-name">Blend Azul</span>
+                            <span class="item-price">$4.600</span>
+                        </div>
+                        <div class="menu-item">
+                            <span class="item-name">Blend Oriental</span>
+                            <span class="item-price">$4.600</span>
+                        </div>
+                        <div class="menu-item">
+                            <span class="item-name">Blend Chocolate</span>
+                            <span class="item-price">$4.600</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- BRUNCH -->
+                <div class="menu-category" data-category="brunch">
+                    <div class="menu-items">
+                        <div class="menu-item">
+                            <span class="item-name">Duo de Tostadas</span>
+                            <span class="item-price">$5.200</span>
+                        </div>
+                        <div class="menu-item">
+                            <span class="item-name">Tostón de Masa Madre</span>
+                            <span class="item-price">$8.800</span>
+                        </div>
+                        <div class="menu-item">
+                            <span class="item-name">Bowl de Yogur Natural</span>
+                            <span class="item-price">$6.000</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- BAKERY -->
+                <div class="menu-category" data-category="bakery">
+                    <div class="menu-items">
+                        <div class="menu-item">
+                            <span class="item-name">Muffin del Día</span>
+                            <span class="item-price">$4.600</span>
+                        </div>
+                        <div class="menu-item">
+                            <span class="item-name">Roll del Día</span>
+                            <span class="item-price">$4.100</span>
+                        </div>
+                        <div class="menu-item">
+                            <span class="item-name">French Toast</span>
+                            <span class="item-price">$8.200</span>
+                        </div>
+                        <div class="menu-item">
+                            <span class="item-name">Cookie</span>
+                            <span class="item-price">$3.800</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- GLUTEN FREE -->
+                <div class="menu-category" data-category="gluten">
+                    <div class="menu-items">
+                        <div class="menu-item">
+                            <span class="item-name">Brownie de Chocolate</span>
+                            <span class="item-price">$5.200</span>
+                        </div>
+                        <div class="menu-item">
+                            <span class="item-name">Brownie de Limón</span>
+                            <span class="item-price">$5.200</span>
+                        </div>
+                        <div class="menu-item">
+                            <span class="item-name">Crumble de Manzana</span>
+                            <span class="item-price">$5.200</span>
+                        </div>
+                        <div class="menu-item">
+                            <span class="item-name">Dulce de Leche y Coco</span>
+                            <span class="item-price">$5.200</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- SALADO -->
+                <div class="menu-category" data-category="salado">
+                    <div class="menu-items">
+                        <div class="menu-item">
+                            <span class="item-name">Sellado de Jamón y Queso</span>
+                            <span class="item-price">$6.500</span>
+                        </div>
+                        <div class="menu-item">
+                            <span class="item-name">Sellado Veggie</span>
+                            <span class="item-price">$7.700</span>
+                        </div>
+                        <div class="menu-item">
+                            <span class="item-name">Focaccia Mortaza</span>
+                            <span class="item-price">$9.000</span>
+                        </div>
+                        <div class="menu-item">
+                            <span class="item-name">Focaccia Serrana</span>
+                            <span class="item-price">$9.000</span>
+                        </div>
+                        <div class="menu-item">
+                            <span class="item-name">Focaccia Veggie</span>
+                            <span class="item-price">$9.000</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- PASTRY SECTION -->
+    <section class="pastry">
+        <div class="container">
+            <h3 class="pastry__title">Pastelería Artesanal</h3>
+            <div class="pastry__grid">
+                <div class="pastry-item">
+                    <span class="pastry-name">Cake del Día</span>
+                    <span class="pastry-price">$7.000</span>
+                </div>
+                <div class="pastry-item">
+                    <span class="pastry-name">Cheese Cake del Día</span>
+                    <span class="pastry-price">$7.700</span>
+                </div>
+                <div class="pastry-item">
+                    <span class="pastry-name">Mini Lemon Pie</span>
+                    <span class="pastry-price">$5.700</span>
+                </div>
+                <div class="pastry-item">
+                    <span class="pastry-name">Mini Crumble Manzana</span>
+                    <span class="pastry-price">$5.700</span>
+                </div>
+                <div class="pastry-item">
+                    <span class="pastry-name">Mini Pie Moka</span>
+                    <span class="pastry-price">$5.700</span>
+                </div>
+                <div class="pastry-item">
+                    <span class="pastry-name">Mini Pie del Día</span>
+                    <span class="pastry-price">$5.700</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- PROMOS SECTION -->
+    <section class="promos">
+        <div class="container">
+            <h2 class="section-title">Promociones de la Semana</h2>
+            <div class="promos__grid">
+                <div class="promo-card">
+                    <h4>Todos los días</h4>
+                    <div class="promo-item">
+                        <p>Cake del Día + Infusión Mediana</p>
+                        <span class="promo-price">$11.500</span>
+                    </div>
+                    <div class="promo-item">
+                        <p>Sellado Jamón y Queso + Infusión Mediana</p>
+                        <span class="promo-price">$10.000</span>
+                    </div>
+                    <div class="promo-item">
+                        <p>Combo Proteico</p>
+                        <p class="promo-desc">Omelette, tostadas integrales, infusión mediana</p>
+                        <span class="promo-price">$8.000</span>
+                    </div>
+                </div>
+
+                <div class="promo-card">
+                    <h4>Lunes Mañana</h4>
+                    <p class="promo-label">Detox</p>
+                    <p class="promo-desc">Café, jugo, tostada integral, huevo revuelto, dip queso crema y bowl de frutas</p>
+                    <span class="promo-price">$10.000</span>
+                </div>
+
+                <div class="promo-card">
+                    <h4>Lunes Tarde</h4>
+                    <p class="promo-label">Proteico</p>
+                    <p class="promo-desc">Café, panqueques de avena, fruta y miel</p>
+                    <span class="promo-price">$8.000</span>
+                </div>
+
+                <div class="promo-card">
+                    <h4>Miércoles Tarde</h4>
+                    <p class="promo-desc">2 Cafés + Panqueques de Nutella con frutos rojos</p>
+                    <span class="promo-price">$12.500</span>
+                </div>
+
+                <div class="promo-card">
+                    <h4>Jueves 19:30-21:30</h4>
+                    <p class="promo-label">Happy Hour</p>
+                    <p class="promo-desc">Espresso Tonic 2x1</p>
+                    <span class="promo-price">Promoción</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- MEETING ROOM SECTION -->
+    <section class="meeting-room">
+        <div class="container">
+            <h2 class="section-title">Sala de Reuniones</h2>
+            <div class="meeting-content">
+                <div class="meeting-info">
+                    <p>¿Necesitás un espacio para trabajar o reunirte? Contamos con una sala diseñada para brindarte toda la comodidad y privacidad que requieres.</p>
+                    <div class="meeting-details">
+                        <p><strong>Horarios disponibles:</strong></p>
+                        <p>Lunes a Viernes</p>
+                        <p>8:30 a 13:30 | 17:30 a 21:30</p>
+                    </div>
+                </div>
+                <div class="meeting-cta">
+                    <a href="https://wa.me/5426458548471?text=Hola%20Casa%20Azul%2C%20me%20gustar%C3%ADa%20reservar%20la%20sala%20de%20reuniones" target="_blank" class="btn btn--primary">Reservar Sala</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CUSTOM ORDERS SECTION -->
+    <section class="custom-orders">
+        <div class="container">
+            <h2 class="section-title">Encargos Especiales</h2>
+            <div class="orders-content">
+                <p>¿Buscas algo especial? Realizamos tortas personalizadas y encargos especiales adaptados a tus preferencias.</p>
+                <div class="orders-cta">
+                    <a href="https://wa.me/5426458548471?text=Hola%20Casa%20Azul%2C%20me%20gustar%C3%ADa%20hacer%20un%20encargo%20especial" target="_blank" class="btn btn--primary">Contáctanos</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CONTACT SECTION -->
+    <section class="contact" id="contact">
+        <div class="container">
+            <h2 class="section-title">Contacto</h2>
+            <div class="contact-grid">
+                <div class="contact-item">
+                    <h4>Dirección</h4>
+                    <p>General Paz 389</p>
+                </div>
+                <div class="contact-item">
+                    <h4>Horarios</h4>
+                    <p>Lunes a Viernes</p>
+                    <p>8:30 a 13:30 | 17:30 a 21:30</p>
+                </div>
+                <div class="contact-item">
+                    <h4>Teléfono</h4>
+                    <p><a href="tel:+5426458548471">+54 264 585 4847</a></p>
+                </div>
+                <div class="contact-item">
+                    <h4>Instagram</h4>
+                    <p><a href="https://instagram.com/casaazul_____" target="_blank">@casaazul_____</a></p>
+                </div>
+            </div>
+            <div class="contact-cta">
+                <a href="https://wa.me/5426458548471" target="_blank" class="btn btn--primary">Chat por WhatsApp</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2024 Casa Azul. Todos los derechos reservados.</p>
+            <p class="footer-tagline">Café con calidez</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
